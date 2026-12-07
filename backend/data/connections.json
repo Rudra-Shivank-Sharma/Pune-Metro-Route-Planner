@@ -1,0 +1,143 @@
+[
+    {
+        "from": "pcmc",
+        "to": "sant_tukaram_nagar",
+        "line": "Purple"
+    },
+    {
+        "from": "sant_tukaram_nagar",
+        "to": "bhosari",
+        "line": "Purple"
+    },
+    {
+        "from": "bhosari",
+        "to": "kasarwadi",
+        "line": "Purple"
+    },
+    {
+        "from": "kasarwadi",
+        "to": "phugewadi",
+        "line": "Purple"
+    },
+    {
+        "from": "phugewadi",
+        "to": "dapodi",
+        "line": "Purple"
+    },
+    {
+        "from": "dapodi",
+        "to": "bopodi",
+        "line": "Purple"
+    },
+    {
+        "from": "bopodi",
+        "to": "khadki",
+        "line": "Purple"
+    },
+    {
+        "from": "khadki",
+        "to": "range_hill",
+        "line": "Purple"
+    },
+    {
+        "from": "range_hill",
+        "to": "shivaji_nagar",
+        "line": "Purple"
+    },
+    {
+        "from": "shivaji_nagar",
+        "to": "district_court",
+        "line": "Purple"
+    },
+    {
+        "from": "district_court",
+        "to": "kasba_peth",
+        "line": "Purple"
+    },
+    {
+        "from": "kasba_peth",
+        "to": "mandai",
+        "line": "Purple"
+    },
+    {
+        "from": "mandai",
+        "to": "swargate",
+        "line": "Purple"
+    },
+
+    {
+        "from": "vanaz",
+        "to": "anand_nagar",
+        "line": "Aqua"
+    },
+    {
+        "from": "anand_nagar",
+        "to": "paud_phata",
+        "line": "Aqua"
+    },
+    {
+        "from": "paud_phata",
+        "to": "sndt_college",
+        "line": "Aqua"
+    },
+    {
+        "from": "sndt_college",
+        "to": "garware_college",
+        "line": "Aqua"
+    },
+    {
+        "from": "garware_college",
+        "to": "deccan_gymkhana",
+        "line": "Aqua"
+    },
+    {
+        "from": "deccan_gymkhana",
+        "to": "sambhaji_udyan",
+        "line": "Aqua"
+    },
+    {
+        "from": "sambhaji_udyan",
+        "to": "pmc",
+        "line": "Aqua"
+    },
+    {
+        "from": "pmc",
+        "to": "district_court",
+        "line": "Aqua"
+    },
+    {
+        "from": "district_court",
+        "to": "mangalwar_peth",
+        "line": "Aqua"
+    },
+    {
+        "from": "mangalwar_peth",
+        "to": "pune_railway_station",
+        "line": "Aqua"
+    },
+    {
+        "from": "pune_railway_station",
+        "to": "ruby_hall",
+        "line": "Aqua"
+    },
+    {
+        "from": "ruby_hall",
+        "to": "bund_garden",
+        "line": "Aqua"
+    },
+    {
+        "from": "bund_garden",
+        "to": "yerawada",
+        "line": "Aqua"
+    },
+    {
+        "from": "yerawada",
+        "to": "kalyani_nagar",
+        "line": "Aqua"
+    },
+    {
+        "from": "kalyani_nagar",
+        "to": "ramwadi",
+        "line": "Aqua"
+    }
+]

@@ -1,0 +1,294 @@
+[
+    {
+        "id": "pcmc",
+        "name": "PCMC",
+        "aliases": ["PCMC Bhavan", "Pimpri Chinchwad Municipal Corporation"],
+        "line": "Purple",
+        "sequence": 1,
+        "latitude": 18.62932,
+        "longitude": 73.80329,
+        "interchange": false
+    },
+    {
+        "id": "sant_tukaram_nagar",
+        "name": "Sant Tukaram Nagar",
+        "aliases": ["Tukaram Nagar"],
+        "line": "Purple",
+        "sequence": 2,
+        "latitude": 18.61453,
+        "longitude": 73.81575,
+        "interchange": false
+    },
+    {
+        "id": "bhosari",
+        "name": "Bhosari",
+        "aliases": ["Nashik Phata", "Bhosari Nashik Phata"],
+        "line": "Purple",
+        "sequence": 3,
+        "latitude": 18.60750,
+        "longitude": 73.82420,
+        "interchange": false
+    },
+    {
+        "id": "kasarwadi",
+        "name": "Kasarwadi",
+        "aliases": [],
+        "line": "Purple",
+        "sequence": 4,
+        "latitude": 18.59962,
+        "longitude": 73.82726,
+        "interchange": false
+    },
+    {
+        "id": "phugewadi",
+        "name": "Phugewadi",
+        "aliases": [],
+        "line": "Purple",
+        "sequence": 5,
+        "latitude": 18.59111,
+        "longitude": 73.83115,
+        "interchange": false
+    },
+    {
+        "id": "dapodi",
+        "name": "Dapodi",
+        "aliases": [],
+        "line": "Purple",
+        "sequence": 6,
+        "latitude": 18.58377,
+        "longitude": 73.83384,
+        "interchange": false
+    },
+    {
+        "id": "bopodi",
+        "name": "Bopodi",
+        "aliases": ["Bapodi"],
+        "line": "Purple",
+        "sequence": 7,
+        "latitude": 18.56974,
+        "longitude": 73.83813,
+        "interchange": false
+    },
+    {
+        "id": "khadki",
+        "name": "Khadki",
+        "aliases": [],
+        "line": "Purple",
+        "sequence": 8,
+        "latitude": 18.57690,
+        "longitude": 73.83920,
+        "interchange": false
+    },
+    {
+        "id": "range_hill",
+        "name": "Range Hill",
+        "aliases": ["Range Hills"],
+        "line": "Purple",
+        "sequence": 9,
+        "latitude": 18.55680,
+        "longitude": 73.84080,
+        "interchange": false
+    },
+    {
+        "id": "shivaji_nagar",
+        "name": "Shivaji Nagar",
+        "aliases": ["Shivajinagar"],
+        "line": "Purple",
+        "sequence": 10,
+        "latitude": 18.53269,
+        "longitude": 73.84955,
+        "interchange": false
+    },
+    {
+        "id": "district_court",
+        "name": "District Court",
+        "aliases": ["Civil Court", "District Court Metro Station"],
+        "line": "Purple/Aqua",
+        "sequence": 11,
+        "latitude": 18.52689,
+        "longitude": 73.85802,
+        "interchange": true
+    },
+    {
+        "id": "kasba_peth",
+        "name": "Kasba Peth",
+        "aliases": ["Budhwar Peth", "Kasba Peth Metro Station"],
+        "line": "Purple",
+        "sequence": 12,
+        "latitude": 18.52122,
+        "longitude": 73.85955,
+        "interchange": false
+    },
+    {
+        "id": "mandai",
+        "name": "Mandai",
+        "aliases": ["Mahatma Phule Mandai"],
+        "line": "Purple",
+        "sequence": 13,
+        "latitude": 18.51302,
+        "longitude": 73.85689,
+        "interchange": false
+    },
+    {
+        "id": "swargate",
+        "name": "Swargate",
+        "aliases": [],
+        "line": "Purple",
+        "sequence": 14,
+        "latitude": 18.49959,
+        "longitude": 73.85781,
+        "interchange": false
+    },
+
+    {
+        "id": "vanaz",
+        "name": "Vanaz",
+        "aliases": [],
+        "line": "Aqua",
+        "sequence": 1,
+        "latitude": 18.50710,
+        "longitude": 73.80527,
+        "interchange": false
+    },
+    {
+        "id": "anand_nagar",
+        "name": "Anand Nagar",
+        "aliases": [],
+        "line": "Aqua",
+        "sequence": 2,
+        "latitude": 18.50956,
+        "longitude": 73.81404,
+        "interchange": false
+    },
+    {
+    "id": "paud_phata",
+    "name": "Paud Phata",
+    "aliases": ["Ideal Colony"],
+    "line": "Aqua",
+    "sequence": 3,
+    "latitude": 18.50910,
+    "longitude": 73.82208,
+    "interchange": false
+},
+    {
+    "id": "sndt_college",
+    "name": "S.N.D.T College",
+    "aliases": ["SNDT College", "Nal Stop"],
+    "line": "Aqua",
+    "sequence": 4,
+    "latitude": 18.50725,
+    "longitude": 73.82867,
+    "interchange": false
+},
+    {
+        "id": "garware_college",
+        "name": "Garware College",
+        "aliases": [],
+        "line": "Aqua",
+        "sequence": 5,
+        "latitude": 18.51204,
+        "longitude": 73.83799,
+        "interchange": false
+    },
+    {
+        "id": "deccan_gymkhana",
+        "name": "Deccan Gymkhana",
+        "aliases": [],
+        "line": "Aqua",
+        "sequence": 6,
+        "latitude": 18.51631,
+        "longitude": 73.84447,
+        "interchange": false
+    },
+    {
+        "id": "sambhaji_udyan",
+        "name": "Chhatrapati Sambhaji Udyan",
+        "aliases": ["Sambhaji Park"],
+        "line": "Aqua",
+        "sequence": 7,
+        "latitude": 18.52012,
+        "longitude": 73.84760,
+        "interchange": false
+    },
+    {
+        "id": "pmc",
+        "name": "PMC",
+        "aliases": ["PMC Bhavan", "Pune Municipal Corporation"],
+        "line": "Aqua",
+        "sequence": 8,
+        "latitude": 18.52274,
+        "longitude": 73.85335,
+        "interchange": false
+    },
+    
+    {
+        "id": "mangalwar_peth",
+        "name": "Mangalwar Peth",
+        "aliases": ["RTO Pune"],
+        "line": "Aqua",
+        "sequence": 10,
+        "latitude": 18.53002,
+        "longitude": 73.86523,
+        "interchange": false
+    },
+    {
+        "id": "pune_railway_station",
+        "name": "Pune Railway Station",
+        "aliases": ["Pune Junction", "Pune Rly Station"],
+        "line": "Aqua",
+        "sequence": 11,
+        "latitude": 18.52969,
+        "longitude": 73.87256,
+        "interchange": false
+    },
+    {
+        "id": "ruby_hall",
+        "name": "Ruby Hall Clinic",
+        "aliases": ["Ruby Hall"],
+        "line": "Aqua",
+        "sequence": 12,
+        "latitude": 18.53263,
+        "longitude": 73.87780,
+        "interchange": false
+    },
+    {
+        "id": "bund_garden",
+        "name": "Bund Garden",
+        "aliases": [],
+        "line": "Aqua",
+        "sequence": 13,
+        "latitude": 18.54059,
+        "longitude": 73.88344,
+        "interchange": false
+    },
+    {
+        "id": "yerawada",
+        "name": "Yerawada",
+        "aliases": ["Yerwada"],
+        "line": "Aqua",
+        "sequence": 14,
+        "latitude": 18.54527,
+        "longitude": 73.88650,
+        "interchange": false
+    },
+    {
+        "id": "kalyani_nagar",
+        "name": "Kalyani Nagar",
+        "aliases": ["Kalyaninagar"],
+        "line": "Aqua",
+        "sequence": 15,
+        "latitude": 18.54448,
+        "longitude": 73.90570,
+        "interchange": false
+    },
+    {
+        "id": "ramwadi",
+        "name": "Ramwadi",
+        "aliases": [],
+        "line": "Aqua",
+        "sequence": 16,
+        "latitude": 18.55739,
+        "longitude": 73.90870,
+        "interchange": false
+    }
+]

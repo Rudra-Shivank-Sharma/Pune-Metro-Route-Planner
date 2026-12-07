@@ -1,0 +1,275 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pune Metro Route Planner</title>
+
+    <!-- Leaflet CSS -->
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    >
+
+    <!-- Application CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo-section">
+            <div class="logo">🚇</div>
+
+            <div>
+                <h1>Pune Metro</h1>
+                <p>Route Planner</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- SEARCH SECTION -->
+        <section class="search-card">
+
+            <h2>Plan Your Journey</h2>
+
+            <p class="subtitle">
+                Find the shortest metro route across Pune.
+            </p>
+
+            <!-- CURRENT LOCATION -->
+            <div class="input-group">
+
+                <label for="location">
+                    📍 Your Current Location
+                </label>
+
+                <div class="location-row">
+
+                    <input
+                        type="text"
+                        id="location"
+                        placeholder="Enter latitude, longitude"
+                        autocomplete="off"
+                    >
+
+                    <button
+                        type="button"
+                        id="location-btn"
+                        class="secondary-btn"
+                    >
+                        Use My Location
+                    </button>
+
+                </div>
+
+                <small id="location-status">
+                    Use GPS or enter coordinates as latitude, longitude.
+                </small>
+
+            </div>
+
+            <!-- DESTINATION SEARCH -->
+            <div class="input-group">
+
+                <label for="destination">
+                    📍 Destination Place or Metro Station
+                </label>
+
+                <input
+                    type="text"
+                    id="destination"
+                    placeholder="e.g. Phoenix Marketcity, Pune"
+                    value="Phoenix Marketcity, Pune"
+                    autocomplete="off"
+                >
+
+                <small>
+                    Search for a mall, college, landmark, or metro station.
+                </small>
+
+            </div>
+
+            <!-- FIND ROUTE -->
+            <button
+                type="button"
+                id="find-route-btn"
+                class="primary-btn"
+            >
+                Find Shortest Route
+            </button>
+
+        </section>
+
+        <!-- LOADING -->
+        <div id="loading" class="loading hidden">
+            🚇 Finding your metro route...
+        </div>
+
+        <!-- ERROR MESSAGE -->
+        <div
+            id="error-message"
+            class="error-message hidden"
+            role="alert"
+        ></div>
+
+        <!-- RESULTS -->
+        <section id="results" class="results hidden">
+
+            <div class="section-title">
+                <h2>Journey Details</h2>
+            </div>
+
+            <!-- NEAREST STATION TO USER -->
+            <div class="nearest-card">
+
+                <div class="result-icon">🚉</div>
+
+                <div>
+                    <span class="result-label">
+                        Nearest Metro Station to You
+                    </span>
+
+                    <h3 id="nearest-station">—</h3>
+
+                    <p id="nearest-distance">—</p>
+                </div>
+
+            </div>
+
+            <!-- NEAREST STATION TO DESTINATION -->
+            <div class="nearest-card">
+
+                <div class="result-icon">🏁</div>
+
+                <div>
+                    <span class="result-label">
+                        Destination's Nearest Metro Station
+                    </span>
+
+                    <h3 id="destination-nearest-station">—</h3>
+
+                    <p id="destination-station-distance">—</p>
+                </div>
+
+            </div>
+
+            <!-- JOURNEY STATISTICS -->
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <span class="stat-icon">📏</span>
+
+                    <span class="stat-label">
+                        Metro Distance
+                    </span>
+
+                    <strong id="total-distance">—</strong>
+                </div>
+
+                <div class="stat-card">
+                    <span class="stat-icon">🚉</span>
+
+                    <span class="stat-label">
+                        Stations
+                    </span>
+
+                    <strong id="station-count">—</strong>
+                </div>
+
+                <div class="stat-card">
+                    <span class="stat-icon">🔄</span>
+
+                    <span class="stat-label">
+                        Interchanges
+                    </span>
+
+                    <strong id="interchanges">—</strong>
+                </div>
+
+                <div class="stat-card">
+                    <span class="stat-icon">💰</span>
+
+                    <span class="stat-label">
+                        Estimated Fare
+                    </span>
+
+                    <strong id="fare">—</strong>
+                </div>
+
+                <div class="stat-card">
+                    <span class="stat-icon">⏱️</span>
+
+                    <span class="stat-label">
+                        Estimated Metro Time
+                    </span>
+
+                    <strong id="estimated-time">—</strong>
+                </div>
+
+                <div class="stat-card">
+                    <span class="stat-icon">🚇</span>
+
+                    <span class="stat-label">
+                        Metro Lines
+                    </span>
+
+                    <strong id="lines">—</strong>
+                </div>
+
+            </div>
+
+            <!-- ROUTE STATIONS -->
+            <div class="route-card">
+
+                <h2>🚇 Your Metro Route</h2>
+
+                <div id="route-list">
+                    <!-- Populated by app.js -->
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- MAP -->
+        <section class="map-section">
+
+            <div class="section-title">
+                <h2>🗺️ Pune Metro Map</h2>
+            </div>
+
+            <div id="map"></div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>Pune Metro Route Planner</p>
+
+        <small>
+            Graph Theory • BFS • Dijkstra • Shortest Path
+        </small>
+
+    </footer>
+
+    <!-- LEAFLET JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- APPLICATION JS -->
+    <script src="js/map.js"></script>
+    <script src="js/route.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
